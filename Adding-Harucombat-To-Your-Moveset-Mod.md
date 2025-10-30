@@ -2,7 +2,7 @@ WIP
 
 ## Step 1) Add it as Dependency
 * Open your mod-meta.yaml
-* Add or change Dependencies like so: `Dependencies: c5144d04-1664-438e-bfd6-f1aaa8372e35`
+* Add or change Dependencies like so: `Dependencies: 5aa49378-a7a9-4285-9e0e-336f1f446813`
 
 This is important to make it clear to the Mod Manager that you depend on Harucombat's files for your mod to work, It will always try to install the library automatically for you.
 
