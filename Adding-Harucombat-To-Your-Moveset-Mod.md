@@ -18,3 +18,10 @@ From the essential files of [Haruka Combat Restoration](https://www.nexusmods.co
 * Includes encounter tables for Haruka.
 ### wdr_par_en
 * Enables Haruka to enter the gun shop in Sotenbori.
+### motion
+* Includes Haruka moveset
+
+## Add These Files To Your Mod
+* All movesets in fighter_command starting with "haruka_"
+* BTL/P_HAL from ActionSet
+* All HActs starting with y5c on hact chp
