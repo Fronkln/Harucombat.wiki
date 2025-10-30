@@ -17,7 +17,7 @@ From the essential files of [Haruka Combat Restoration](https://www.nexusmods.co
 ### staypar
 * Includes encounter tables for Haruka.
 ### wdr_par_en
-* Enables Haruka to enter the gun shop in Sotenbori.
+* Enables Haruka to enter the gun shop in Sotenbori and coliseum on Kamurocho.
 ### motion
 * Includes Haruka moveset
 
