@@ -25,3 +25,4 @@ From the essential files of [Haruka Combat Restoration](https://www.nexusmods.co
 * All movesets in fighter_command starting with "haruka_"
 * BTL/P_HAL from ActionSet
 * All HActs starting with y5c on hact chp
+* Everything in property.bin starting with P_HAL_ENC
